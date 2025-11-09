@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="3CPSSrBMfUaJF1QCsKTtSg" Reference="Hutb6Yp23UKzPFM5MTDZQQ/NbCy4IrNbUu5vUKxwlFxFw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="AiwALTpjG02oejyBIqqz8Q" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAA4SURBVDhPY0i32n4AiP+TifeDDMAmQTQeZAbAADIbG0DWQ10DyMGjXhh0XiAHU8WA/eiCxOPtuwEl0a7qam5sogAAAABJRU5ErkJggg==" Reference="Hutb6Yp23UKzPFM5MTDZQQ/NbCy4IrNbUu5vUKxwlFxFw" Selector="&lt;html app='chrome.exe' title='SJEC CSDS V Sem - Daily Attendance' /&gt;" Url="https://docs.google.com/forms/d/e/1FAIpQLSfim-c7tG297saxbV7Fxyk68tXFcpez5py5R6-0ieFb12yA_w/viewform" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="37193ee50e40781f530037c713873937.jpg" xmlns="">0kL2k1qInJUKaNWiqoAyp4w</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

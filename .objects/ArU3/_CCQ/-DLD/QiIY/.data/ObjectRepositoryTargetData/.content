@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6ttn9EiVbUS5Dx1c5Ei7KQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/1KCtRg_ZvWvN3HjmaUSVtIslnLCXVb7QEoWiEyoKa5Co/edit" CVScreenId="c464a1f1-5c28-43aa-8350-9bf2be9c6efc" CvTextArea="667, 429, 95, 12" CvTextArgument="Short answer text" CvType="Text" DesignTimeRectangle="669, 427, 300, 19" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Short answer text' tag='INPUT' /&gt;" Guid="8a969e30-0769-4895-8b9c-8edfeabb2766" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SJEC CSDS V Sem - Daily Attendance - Google Forms' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2fbd668a417d6b8c34984b0205385638.png" xmlns="">0fOyH5fbqxE2P-HjTitg9FA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

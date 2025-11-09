@@ -1,0 +1,6 @@
+{
+  "Name": "AttendanceAutomation",
+  "ProjectType": "Process",
+  "Description": "Simple Automation",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome SJEC CSDS V Sem - Daily Attendance - G",
+  "Type": "App",
+  "Id": "1gRWJv5bYEmDlFh9IgkxyA",
+  "Reference": "Hutb6Yp23UKzPFM5MTDZQQ/1gRWJv5bYEmDlFh9IgkxyA",
+  "Created": "2025-11-09T20:29:31.8467707Z",
+  "Updated": "2025-11-09T20:29:31.8467707Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

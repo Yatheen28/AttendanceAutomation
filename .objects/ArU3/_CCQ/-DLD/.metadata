@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome SJEC CSDS V Sem - Daily Attendance - G",
+  "Type": "Screen",
+  "Id": "-DLDJ5ZaRUOBva4gFXoGrA",
+  "Reference": "Hutb6Yp23UKzPFM5MTDZQQ/-DLDJ5ZaRUOBva4gFXoGrA",
+  "ParentRef": "Hutb6Yp23UKzPFM5MTDZQQ/_CCQXpeV10WLri1mHeu4sQ",
+  "Created": "2025-11-09T20:06:44.0300361Z",
+  "Updated": "2025-11-09T20:06:44.0300361Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
